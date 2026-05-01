@@ -1,0 +1,32 @@
+{
+  "n_posts": 26913,
+  "n_tokens": 1027127,
+  "n_terms": 38599,
+  "n_authors": 4580,
+  "n_keywords": 71,
+  "avg_post_chars": 386.0010032326385,
+  "date_min": "2022-03-12",
+  "date_max": "2024-07-03",
+  "top20_dfidf_terms": [
+    "trump",
+    "maga",
+    "russia",
+    "biden",
+    "truth",
+    "usa",
+    "truths",
+    "fjb",
+    "trumpwon",
+    "recent",
+    "hunterbiden",
+    "ukraine",
+    "americafirst",
+    "trumptruths",
+    "covfefe",
+    "saveamerica",
+    "jan",
+    "wwg",
+    "wga",
+    "god"
+  ]
+}

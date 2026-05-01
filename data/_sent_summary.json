@@ -1,0 +1,23 @@
+{
+  "n_lexicon_terms": 1819,
+  "n_sentiment_terms_in_vocab": 1448,
+  "n_sentiment_tokens": 139679,
+  "n_posts_with_sentiment": 23317,
+  "overall_mean_sentiment": 0.36599345479169193,
+  "pct_negative": 0.33409100656173607,
+  "pct_positive": 0.6197195179482781,
+  "most_negative_keywords": [
+    "LIAR",
+    "Treason",
+    "Disney",
+    "deepstate",
+    "climatehoax"
+  ],
+  "most_positive_keywords": [
+    "VoteForTrumpNoTaxOnTips",
+    "fathersday",
+    "FlagDay2024",
+    "searchresult",
+    "flagday"
+  ]
+}

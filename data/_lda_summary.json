@@ -1,0 +1,93 @@
+{
+  "K": 10,
+  "alpha": 0.5,
+  "eta": 0.05,
+  "n_iters": 12,
+  "n_docs": 71,
+  "n_terms": 2500,
+  "filter": "POS in {Noun, Verb}; top 2500 terms by dfidf; non-stop",
+  "topics": {
+    "T00": [
+      "trump",
+      "maga",
+      "truth",
+      "trumpwon",
+      "usa"
+    ],
+    "T01": [
+      "trump",
+      "god",
+      "truth",
+      "debate",
+      "jesus"
+    ],
+    "T02": [
+      "trump",
+      "draft",
+      "detroit",
+      "maga",
+      "war"
+    ],
+    "T03": [
+      "trump",
+      "texas",
+      "maga",
+      "usa",
+      "virginia"
+    ],
+    "T04": [
+      "dad",
+      "trump",
+      "fathersday",
+      "flagday",
+      "maga"
+    ],
+    "T05": [
+      "trump",
+      "putin",
+      "maga",
+      "tuckercarlson",
+      "biden"
+    ],
+    "T06": [
+      "trump",
+      "maga",
+      "biden",
+      "fjb",
+      "truth"
+    ],
+    "T07": [
+      "maga",
+      "trump",
+      "russia",
+      "biden",
+      "truth"
+    ],
+    "T08": [
+      "trump",
+      "wwg",
+      "wga",
+      "saveamerica",
+      "truth"
+    ],
+    "T09": [
+      "trump",
+      "truth",
+      "maga",
+      "americafirst",
+      "treason"
+    ]
+  },
+  "mean_topic_weight": {
+    "T00": 0.10679186801210856,
+    "T01": 0.285319177448794,
+    "T02": 0.03906943259242637,
+    "T03": 0.05941223965272178,
+    "T04": 0.08589052832572763,
+    "T05": 0.06139459308045001,
+    "T06": 0.07334582471553479,
+    "T07": 0.09041343506723806,
+    "T08": 0.11183335922323133,
+    "T09": 0.08652954188176752
+  }
+}

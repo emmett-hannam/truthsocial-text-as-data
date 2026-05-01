@@ -1,0 +1,70 @@
+{
+  "explained_var_top10": [
+    0.0695137186261657,
+    0.0440903731802423,
+    0.0410825914477379,
+    0.0366561793108805,
+    0.0310665012715262,
+    0.0288993513454172,
+    0.0274056653888747,
+    0.024847717529397,
+    0.0239125761995233,
+    0.0228139184459414
+  ],
+  "top5_pos_pc1": [
+    "holyspirit",
+    "scripture",
+    "biblestudy",
+    "wisdom",
+    "grace"
+  ],
+  "top5_neg_pc1": [
+    "snowflake",
+    "impeach",
+    "laptopfromhell",
+    "bidenlaptop",
+    "laptop"
+  ],
+  "top5_pos_pc2": [
+    "hilary",
+    "recent",
+    "emails",
+    "trump",
+    "trumpcampaign"
+  ],
+  "top5_neg_pc2": [
+    "holyspirit",
+    "scripture",
+    "fathersday",
+    "prayer",
+    "faith"
+  ],
+  "top5_pos_pc3": [
+    "presidentialdebate",
+    "obama",
+    "fakenews",
+    "debate",
+    "barackobama"
+  ],
+  "top5_neg_pc3": [
+    "trumpcampaign",
+    "votefortrumpnotaxontips",
+    "detroit",
+    "nov",
+    "republicanshaveavoterturnoutproblem"
+  ],
+  "top5_pos_pc4": [
+    "trumpcampaign",
+    "votefortrumpnotaxontips",
+    "flagday",
+    "neversurrender",
+    "republicanshaveavoterturnoutproblem"
+  ],
+  "top5_neg_pc4": [
+    "iowa",
+    "hispanics",
+    "chicago",
+    "boston",
+    "delaware"
+  ]
+}

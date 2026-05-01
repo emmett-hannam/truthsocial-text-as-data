@@ -1,0 +1,13 @@
+{
+  "bow_rows": 162587,
+  "dtm_shape": [
+    71,
+    38599
+  ],
+  "tfidf_shape": [
+    71,
+    38599
+  ],
+  "tfidf_l2_features": 4000,
+  "tfidf_l2_principle": "Top 4000 non-stopword terms by global DFIDF; rows L2-normalized."
+}

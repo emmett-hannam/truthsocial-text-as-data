@@ -1,0 +1,8 @@
+{
+  "method": "PPMI cooccurrence (window=5) + randomized truncated SVD (dim=64)",
+  "vocab_size": 2500,
+  "dim": 64,
+  "tsne_top_terms": 250,
+  "tsne_iters": 300,
+  "tsne_perplexity": 20
+}
