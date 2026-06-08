@@ -1,0 +1,22 @@
+# Raw source dataset — ~1.4 GB, far over GitHub's limit
+TruthSocial_2024_ElectionDataset.csv
+
+# Large derived tables (regenerable via regenerate.py) — kept out to keep the repo lightweight.
+# The small LDA/PCA tables and JSON stage-summaries ARE included.
+data/TFIDF.csv
+data/TFIDF_L2.csv
+data/LIB.csv
+data/CORPUS.csv.gz
+data/VOCAB.csv
+data/VOCAB_W2V.csv
+data/BOW.csv
+data/BOW_SENT.csv
+data/DTM.csv
+data/DOC_SENT.csv
+
+# Python / Jupyter / macOS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
